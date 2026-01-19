@@ -1,0 +1,54 @@
+--- Student Record Management ---
+1. Add Student
+2. Display Students
+3. Search Student
+4. Delete Student
+5. Exit
+Enter choice: 1
+Enter Roll Number: 1
+Enter Name: varshaa
+Enter Marks: 95
+Student record added successfully.
+
+--- Student Record Management ---
+1. Add Student
+2. Display Students
+3. Search Student
+4. Delete Student
+5. Exit
+Enter choice: 1
+Enter Roll Number: 2
+Enter Name: swedharani
+Enter Marks: 99
+Student record added successfully.
+
+--- Student Record Management ---
+1. Add Student
+2. Display Students
+3. Search Student
+4. Delete Student
+5. Exit
+Enter choice: 2
+
+Roll	Name	Marks
+1	varshaa	95.00
+2	swedharani	99.00
+
+--- Student Record Management ---
+1. Add Student
+2. Display Students
+3. Search Student
+4. Delete Student
+5. Exit
+Enter choice: 3
+Enter roll number to search: 1
+Record Found: 1 varshaa 95.00
+
+--- Student Record Management ---
+1. Add Student
+2. Display Students
+3. Search Student
+4. Delete Student
+5. Exit
+Enter choice: 5
+Exiting...

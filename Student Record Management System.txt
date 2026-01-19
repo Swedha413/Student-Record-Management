@@ -1,0 +1,17 @@
+# Student Record Management System in C
+
+This project implements a simple student record management system using C programming.
+It allows users to add, view, search, and delete student records using a menu-driven approach.
+
+ Features
+- Add student details
+- Display all student records
+- Search student by roll number
+- Delete student record
+
+Technologies Used
+- C Programming
+- Structures
+- Arrays
+- Functions
+
